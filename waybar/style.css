@@ -1,0 +1,178 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "Inter";
+    font-size: 11px;
+    font-weight: 600;
+    min-height: 0;
+}
+
+/* =========================
+        WAYBAR
+========================= */
+
+window#waybar {
+    background: transparent;
+}
+
+
+/* =========================
+        CONTAINERS
+========================= */
+
+.modules-left,
+.modules-center,
+.modules-right {
+
+    background: rgba(20,20,20,.90);
+
+    border-radius: 12px;
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    padding: 0px 7px;
+}
+
+
+/* =========================
+        CLOCK
+========================= */
+
+#clock {
+
+    color: #ECECEC;
+
+    padding: 0 7px;
+}
+
+
+/* ---------------- STAR ---------------- */
+
+
+/* =========================
+        RIGHT MODULES
+========================= */
+
+#network,
+#pulseaudio,
+#backlight,
+#battery,
+#custom-power {
+
+    color: #ECECEC;
+
+    padding: 0 7px;
+
+}
+
+
+#network:hover,
+#pulseaudio:hover,
+#backlight:hover,
+#battery:hover,
+#custom-power:hover {
+
+    background: rgba(255,255,255,.08);
+
+    border-radius: 8px;
+
+}
+
+
+/* =========================
+        BATTERY STATES
+========================= */
+
+#battery.warning {
+
+    color: #EBCB8B;
+
+}
+
+
+#battery.critical {
+
+    color: #BF616A;
+
+}
+
+/* ---------- LOGO ---------- */
+
+#custom-logo {
+    color: #ECECEC;
+    font-size: 19px;
+    font-weight: 800;
+
+    padding-left: 6px;
+    padding-right: 12px;
+}
+
+/* ---------- WORKSPACES ---------- */
+
+#workspaces {
+    background: transparent;
+    padding: 0;
+}
+
+#workspaces button {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    color: #777777;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    padding: 0 6px;
+    margin: 0;
+
+    transition: all 180ms ease;
+}
+
+#workspaces button:hover {
+    color: #cfcfcf;
+    background: transparent;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+
+    text-shadow:
+        0 0 4px rgba(255,255,255,.90),
+        0 0 10px rgba(255,255,255,.60);
+
+    background: transparent;
+}
+
+#workspaces button.urgent {
+    color: #ff6464;
+}
+
+/* ---------- ACTIVE WINDOW ---------- */
+
+#window {
+    color: #ECECEC;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    padding: 0 12px;
+}
+
+/* =========================
+        TOOLTIP
+========================= */
+
+tooltip {
+
+    background: rgba(20,20,20,.95);
+
+    border-radius: 8px;
+
+}
+
+
+tooltip label {
+
+    color: #FFFFFF;
+
+}

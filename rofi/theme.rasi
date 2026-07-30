@@ -1,0 +1,128 @@
+@import "colors.rasi"
+@import "fonts.rasi"
+
+
+* {
+    background-color: @background;
+    text-color: @foreground;
+}
+
+
+window {
+    location: north;
+    anchor: north;
+
+    y-offset: 80px;
+
+    width: 600px;
+
+    background-color: @background;
+
+    border: 2px;
+    border-color: rgba(255,255,255,0.85);
+
+    border-radius: 14px;
+
+    padding: 12px;
+}
+
+
+mainbox {
+    background-color: @background;
+
+    children: [
+        inputbar,
+        listview
+    ];
+}
+
+inputbar {
+    background-color: #171717;
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    spacing: 10px;
+
+    children: [
+        prompt,
+        entry
+    ];
+}
+
+textbox-prompt-colon {
+    expand: false;
+}
+
+
+prompt {
+    text-color: #FFFFFF;
+
+    str: "";
+}
+
+
+entry {
+    background-color: transparent;
+    text-color: #FFFFFF;
+
+    placeholder: "Search applications...";
+    placeholder-color: #7A7A7A;
+
+    expand: true;
+}
+
+listview {
+
+    background-color: transparent;
+
+    lines: 8;
+
+    spacing: 4px;
+
+   scrollbar: false;
+}
+
+
+element {
+
+    background-color: transparent;
+
+    padding: 6px;
+
+    spacing: 12px;
+
+    border-radius: 8px;
+}
+
+
+element-text {
+
+    background-color: transparent;
+
+    text-color: #ECECEC;
+}
+
+
+element-icon {
+    
+    size: 28px;    
+
+    background-color: transparent;
+
+}
+
+
+element selected {
+
+    background-color: #2C2C2C;
+
+}
+
+
+element selected element-text {
+
+    text-color: #FFFFFF;
+
+}

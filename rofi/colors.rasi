@@ -1,0 +1,10 @@
+* {
+    background: #0D0D0DBB;
+    background-alt: #171717CC;
+
+    foreground: #ECECEC;
+    foreground-alt: #999999;
+
+    border: #F8F8F8;
+    selected: #2C2C2C;
+}

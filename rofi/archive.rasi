@@ -1,0 +1,100 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+}
+
+* {
+    bg:             #0d0d0dF2;
+    bg-alt:         #161616;
+    fg:             #ECECEC;
+    fg-alt:         #8d8d8d;
+
+    accent:         #FFFFFF;
+
+    border:         #3d3d3d;
+
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    transparency: "real";
+    location: center;
+
+    width: 72%;
+    height: 78%;
+
+    border: 2px;
+    border-color: @border;
+
+    border-radius: 16px;
+
+    background-color: @bg;
+}
+
+mainbox {
+    spacing: 18px;
+    padding: 24px;
+}
+
+inputbar {
+    enabled: false;
+}
+
+prompt {
+    enabled: false;
+}
+
+entry {
+    enabled: false;
+}
+
+message {
+    enabled: true;
+}
+
+textbox {
+    text-color: @fg;
+}
+
+listview {
+
+    columns: 4;
+
+    lines: 2;
+
+    spacing: 18px;
+
+    cycle: true;
+
+    dynamic: true;
+
+    scrollbar: false;
+
+    layout: vertical;
+}
+
+element {
+
+    orientation: vertical;
+
+    padding: 8px;
+
+    border-radius: 10px;
+}
+
+element selected {
+
+    background-color: @bg-alt;
+}
+
+element-icon {
+
+    size: 180px;
+}
+
+element-text {
+
+    horizontal-align: 0.5;
+
+    text-color: @fg;
+}

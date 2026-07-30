@@ -1,0 +1,101 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 22,
+    "spacing": 8,
+    "margin-top": 4,
+    "margin-left": 14,
+    "margin-right": 14,
+
+    "modules-left": [
+        "custom/logo",
+        "hyprland/workspaces",
+        "clock"
+    ],
+    
+    "modules-center": [
+    "hyprland/window"
+    ],
+
+    "modules-right": [
+        "network",
+        "pulseaudio",
+        "backlight",
+        "battery",
+        "custom/power"
+    ],
+
+    "hyprland/workspaces": {
+    "format": "{name}",
+    "sort-by-number": true,
+    "all-outputs": true,
+    "persistent-workspaces": {},
+    "on-click": "dispatch hl.dsp.focus({ workspace = <id> })"
+     },
+
+    "hyprland/window": {
+    "max-length": 50,
+    "separate-outputs": true
+    },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip-format": "<big>{:%A, %d %B %Y}</big>",
+        "calendar": {
+            "mode": "month",
+            "weeks-pos": "right"
+        }
+    },
+
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰖪",
+        "tooltip-format": "{essid}",
+        "on-click": "nm-connection-editor"
+    },
+
+    "pulseaudio": {
+        "format": "",
+        "format-muted": "󰝟",
+        "scroll-step": 5,
+        "on-click": "pavucontrol"
+    },
+
+    "backlight": {
+        "format": "☀"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 20,
+            "critical": 10
+        },
+        "format": "{icon} {capacity}%",
+    "format-charging": "󰂄 {capacity}%",
+    "format-icons": [
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+    ]
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "tooltip": false,
+        "on-click": "wlogout"
+    },
+    
+    "custom/logo": {
+    "format": "★",
+    "tooltip": false
+    }
+
+}
