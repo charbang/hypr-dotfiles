@@ -1,0 +1,12 @@
+(defwindow archive
+  :monitor 0
+  :geometry (
+    geometry
+      :width "70%"
+      :height "68%"
+      :anchor "center center")
+
+  :stacking "overlay"
+  :focusable true
+
+  (archive))

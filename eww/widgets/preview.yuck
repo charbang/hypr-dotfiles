@@ -1,0 +1,21 @@
+(defwidget preview []
+
+    (box
+        :class "preview-section"
+        :orientation "vertical"
+
+        (label
+            :class "wallpaper-title"
+            :text current_title
+        )
+
+        (box
+            :class "preview-frame"
+
+            (image
+                :class "preview-image"
+                :path current_image
+            )
+        )
+    )
+)

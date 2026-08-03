@@ -1,0 +1,16 @@
+(defwidget archive []
+
+    (box
+        :class "archive"
+        :orientation "vertical"
+        :space-evenly false
+
+        (archive-header)
+
+        (wallpaper-title)
+
+        (carousel)
+
+        (archive-footer)
+    )
+)

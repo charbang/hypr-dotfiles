@@ -1,0 +1,7 @@
+(defwidget wallpaper-title []
+
+    (label
+        :class "wallpaper-title"
+        :text current_title
+    )
+)

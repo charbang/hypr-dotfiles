@@ -1,0 +1,13 @@
+(defvar current_title "CERATI")
+
+(include "./widgets/window.yuck")
+
+(include "./widgets/archive.yuck")
+
+(include "./widgets/header.yuck")
+
+(include "./widgets/preview.yuck")
+
+(include "./widgets/carousel.yuck")
+
+(include "./widgets/footer.yuck")

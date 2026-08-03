@@ -1,0 +1,44 @@
+(defwidget wallpaper-thumb [file active]
+
+    (box
+        :class {active ? "thumb active" : "thumb"}
+
+        (image
+            :path file
+            :image-width 160
+            :image-height 90
+        )
+    )
+)
+
+
+(defwidget carousel []
+
+    (box
+        :class "carousel"
+        :orientation "horizontal"
+        :space-evenly false
+        :hexpand false
+        :vexpand false
+
+        (wallpaper-thumb
+            :file left2
+            :active false)
+
+        (wallpaper-thumb
+            :file left1
+            :active false)
+
+        (wallpaper-thumb
+            :file center
+            :active true)
+
+        (wallpaper-thumb
+            :file right1
+            :active false)
+
+        (wallpaper-thumb
+            :file right2
+            :active false)
+    )
+)

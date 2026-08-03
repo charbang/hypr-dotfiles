@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+STATE="$HOME/.config/eww/data/state.json"
+DB="$HOME/.config/eww/data/wallpapers.json"
+
+TOTAL=$(jq length "$DB")
+CURRENT=$(jq '.selected' "$STATE")
+
+NEXT=$(( (CURRENT + 1) % TOTAL ))
+
+jq ".[$NEXT]" "$DB" | jq '{
+    selected: .id,
+    title: .title,
+    file: .file
+}' > "$STATE"

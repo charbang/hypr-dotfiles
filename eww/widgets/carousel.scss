@@ -1,0 +1,28 @@
+.carousel {
+
+    spacing: 14px;
+
+    justify-content: center;
+
+    min-width: 100%;
+}
+
+.thumb {
+
+    min-width: 120px;
+
+    min-height: 68px;
+
+    background: $surface;
+
+    border: 1px solid $border;
+
+    border-radius: 10px;
+
+    transition: $normal;
+}
+
+.thumb.active {
+
+    border: 1px solid $border-active;
+}

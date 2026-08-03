@@ -1,0 +1,38 @@
+.carousel {
+
+    margin-top: 26px;
+    margin-bottom: 28px;
+
+}
+
+
+.thumb {
+
+    margin-left: 8px;
+    margin-right: 8px;
+
+    padding: 0;
+
+    min-width: 160px;
+    min-height: 90px;
+
+    border-radius: 10px;
+
+    border: 1px solid #404040;
+
+    opacity: .45;
+
+    transition: 200ms;
+
+}
+
+
+.thumb.active {
+
+    border: 1px solid #FFFFFF;
+
+
+    box-shadow:
+        0 0 8px #FFFFFF,
+        0 0 12px rgba(255,255,255,0.35);
+}

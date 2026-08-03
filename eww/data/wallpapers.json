@@ -1,0 +1,107 @@
+[
+  {
+    "id": 0,
+    "title": "ALADDIN",
+    "file": "ALADDIN.png"
+  },
+  {
+    "id": 1,
+    "title": "ANGEL SKY",
+    "file": "ANGEL_SKY.png"
+  },
+  {
+    "id": 2,
+    "title": "ARCANO",
+    "file": "ARCANO.png"
+  },
+  {
+    "id": 3,
+    "title": "BOWIE STAR",
+    "file": "BOWIE STAR.png"
+  },
+  {
+    "id": 4,
+    "title": "CERATI",
+    "file": "CERATI.png"
+  },
+  {
+    "id": 5,
+    "title": "DAVID BOWIE",
+    "file": "DAVID BOWIE.png"
+  },
+  {
+    "id": 6,
+    "title": "EHHM",
+    "file": "EHHM.png"
+  },
+  {
+    "id": 7,
+    "title": "FISHES ARPEGGI",
+    "file": "FISHES_ARPEGGI.png"
+  },
+  {
+    "id": 8,
+    "title": "GOD'S TOUCH",
+    "file": "GOD'S_TOUCH.png"
+  },
+  {
+    "id": 9,
+    "title": "JIMMY AND KIM",
+    "file": "JIMMY_AND_KIM.png"
+  },
+  {
+    "id": 10,
+    "title": "JINX",
+    "file": "JINX.png"
+  },
+  {
+    "id": 11,
+    "title": "KURT",
+    "file": "KURT.png"
+  },
+  {
+    "id": 12,
+    "title": "LAZARO",
+    "file": "LAZARO.png"
+  },
+  {
+    "id": 13,
+    "title": "MAGIC",
+    "file": "MAGIC.jpg"
+  },
+  {
+    "id": 14,
+    "title": "MEN AND GOD",
+    "file": "MEN_AND_GOD.png"
+  },
+  {
+    "id": 15,
+    "title": "METAMORPHOSIS",
+    "file": "METAMORPHOSIS.png"
+  },
+  {
+    "id": 16,
+    "title": "POWDER AND EKKO",
+    "file": "POWDER_AND_EKKO.png"
+  },
+  {
+    "id": 17,
+    "title": "PUNK SPIDER",
+    "file": "PUNK_SPIDER.png"
+  },
+  {
+    "id": 18,
+    "title": "SPIDER PUNK",
+    "file": "SPIDER_PUNK.png"
+  },
+  {
+    "id": 19,
+    "title": "STARRY SKY",
+    "file": "STARRY_SKY.png"
+  },
+  {
+    "id": 20,
+    "title": "WHITE PONY",
+    "file": "WHITE_PONY.png"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "left2": {
+    "id": 8,
+    "title": "GOD'S TOUCH",
+    "file": "GOD'S_TOUCH.png"
+  },
+  "left1": {
+    "id": 9,
+    "title": "JIMMY AND KIM",
+    "file": "JIMMY_AND_KIM.png"
+  },
+  "center": {
+    "id": 10,
+    "title": "JINX",
+    "file": "JINX.png"
+  },
+  "right1": {
+    "id": 11,
+    "title": "KURT",
+    "file": "KURT.png"
+  },
+  "right2": {
+    "id": 12,
+    "title": "LAZARO",
+    "file": "LAZARO.png"
+  }
+}

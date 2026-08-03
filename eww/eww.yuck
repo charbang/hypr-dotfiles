@@ -1,0 +1,44 @@
+
+(defpoll wallpaper_state
+    :interval "1s"
+    "~/.config/eww/scripts/get-state.sh"
+)
+
+(defpoll current_image
+    :interval "1s"
+    "~/.config/eww/scripts/current-image.sh"
+)
+
+(defpoll current_title
+    :interval "1s"
+    "~/.config/eww/scripts/current-title.sh"
+)
+
+(defvar left2 "")
+(defvar left1 "")
+(defvar center "")
+(defvar right1 "")
+(defvar right2 "")
+
+(include "./widgets/archive.yuck")
+(include "./widgets/header.yuck")
+(include "./widgets/carousel.yuck")
+(include "./widgets/footer.yuck")
+
+(defwindow archive
+    :monitor 0
+
+    :geometry (geometry
+        :width "900px"
+        :height "330px"
+        :anchor "center"
+    )
+
+    :stacking "fg"
+
+    :focusable false
+
+    (archive)
+)
+
+(include "./widgets/title.yuck")

@@ -281,7 +281,11 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("google-chrome-stable"))
-
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("~/.config/eww/scripts/archive.sh"))
+hl.bind(mainMod .. " + PERIOD", hl.dsp.exec_cmd("~/.config/eww/scripts/next.sh"))
+hl.bind(mainMod .. " + COMMA", hl.dsp.exec_cmd("~/.config/eww/scripts/previous.sh"))
+hl.bind(mainMod .. " + KP_DIVIDE", hl.dsp.exec_cmd("~/.config/eww/scripts/random.sh"))
+hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd("eww close archive"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))

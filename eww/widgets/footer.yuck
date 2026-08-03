@@ -1,0 +1,33 @@
+(defwidget archive-footer []
+
+    (box
+        :class "footer"
+        :orientation "horizontal"
+        :space-evenly true
+
+        (label
+            :class "footer-item"
+            :text "←  Previous"
+        )
+
+        (label
+            :class "footer-item"
+            :text "→  Next"
+        )
+
+        (label
+            :class "footer-item"
+            :text "★  Favorite"
+        )
+
+        (label
+            :class "footer-item"
+            :text "⟳  Random"
+        )
+
+        (label
+            :class "footer-item"
+            :text "Esc  Close"
+        )
+    )
+)
